@@ -1,0 +1,120 @@
+1246:3 Non-Major Electives including at least 1 
+1281:Major Electives 
+1352:3 Non-Major Electives including at least 1 
+1387:Major Electives 
+1484:2 Non-Major Electives including at least 1 
+1486:2 Non-Major Electives, including at least 1 
+1544:Major Electives 
+1844:2 Non-Major Electives 
+1847:2 Non-Major Electives 
+1850:2 Non-Major Electives 
+1853:2 Non-Major Electives 
+1856:2 Non-Major Electives 
+2071:Major Electives 
+2256:Law / Non-Major Elective 
+2278:Law / Non-major Elective  
+2440:Non-Major Elective¹ 
+2441:Non-Major Elective¹ 
+2457:Non-major Elective¹ or 
+2470:Non-major Elective 
+2506:Non-major Elective 
+2583:Extra major elective) 
+2587:Extra major elective) 
+2599:Economics Major Elective 
+2603:Economics Major Elective 
+2623:¹ Students who have started studying French and wish to continue will take Beginning French 2 in Year 2 Term 2 as a non-major elective (BA majors would need to postpone Marketing to the May Term (Term 
+2626:† Students have flexibility in scheduling electives (major and non-major) in Years 3 and 4 but must ensure that they ultimately have the needed number of major electives (3 for BA, 2 for MIS & CS) and non-
+2627:major electives (3, including at least 1 Africana). 
+2628:3 Law with Public Policy students must take 3 elective courses. 2 of those courses must be an Africana, and 1 of the remaining electives may be a major or non-major elective.   
+2872:Non-Major Elective 
+3193:• Law / Non-Major Elective (3 
+3230:• Law / non-major elective (3 
+3298:• Non- Major Elective (4 credits)   
+3392:• Non- Major Elective (4 credits)   
+3400:• Non-Major Elective (4 credits) 
+3404:• Economics Major Elective (4 
+3423:• Non-Major Elective (4 credits) 
+3433:• Economics Major Elective (4 
+3435:• Economics Major Elective (4 
+3526:Extra major elective) (4 
+3704:Non-Major Elective or Data 
+4169:• Non-Major Elective (4 units) 
+4652:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4668:Major Elective for BA, MIS. Non-Major Elective for ENG and CS  
+4689:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4711:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4750:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4765:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4826:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4853:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4867:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4899:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4916:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4934:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4953:Major Elective for BA, MIS. Non-Major Elective for ENG and CS 
+4968:Major Elective for BA. Non-Major Elective for MIS, ENG and CS 
+4997:Major Elective for BA. Non-Major Elective for MIS and CS 
+5022:Major Elective for BA. Non-Major Elective for MIS and CS 
+5072:Major Elective for BA. Non-Major Elective for MIS and CS 
+5086:Major Elective for BA. Non-Major Elective for MIS and CS 
+5117:Major Elective for BA. Non-Major Elective for MIS and CS 
+5312:Major Elective For Economics Major 
+5536:Major Elective for BA, MIS. Non-Major Elective for ENG and CS  
+5956:Required for MIS, Elective for CS 
+6641:Elective for CE and EE students   
+6714:Elective for EE and ME students  
+6731:Elective for EE and ME students  
+6744:Elective for EE and ME students  
+6757:Elective for EE and ME students  
+6781:Elective for EE and ME students  
+6791:Elective for EE and ME students  
+6802:Elective for EE and ME students  
+6814:Elective for EE and ME students  
+6830:Elective for EE and ME students  
+6848:Elective for EE and ME students  
+6860:Elective for EE and ME students  
+6879:Elective for EE and ME students  
+6893:Elective for EE and ME students  
+6902:Elective for EE and ME students  
+6913:Elective for EE and ME students  
+6930:Elective for EE and ME students  
+6942:Elective for CE and EE students  
+6954:Required of CE and CS majors, elective for MIS, EE and ME majors  
+6970:Elective for CE and EE students  
+6988:Elective for CE and EE students  
+7017:Elective for CE and EE students   
+7034:Elective for CS, CE and EE students   
+7044:Elective for CE and EE students   
+7853:Non-major elective 
+7872:Non-major elective 
+7892:Non-major elective 
+7913:Non-major elective 
+7952:Non-major elective 
+7962:Non-major elective 
+7986:Non-major elective 
+8018:Non-major elective 
+8042:Non-major elective  
+8073:Non-major elective 
+8088:Non-major elective 
+8098:Non-major Elective 
+8112:Non-major elective 
+8139:Non-major elective  
+8150:Non-major Elective 
+8159:Non-major elective 
+8173:Non-major elective 
+8194:Non-major elective  
+8217:Non-major elective  
+8260:Non-major elective 
+8282:Non-major elective 
+10845:Law / Non-Major Elective 
+10868:Law / Non-major Elective  
+11070:Non-major Elective 
+11272:Non-major Elective 
+11494:Non-major Elective † 
+11517:Non-major Elective † 
+11542:Non-major Elective † 
+11583:Economics Major Elective 
+11598:Economics Major Elective 
+11602:Economics Major Elective 
+11715:Non-Major Elective or Data Structures 
+13068:Non-Major Elective 
